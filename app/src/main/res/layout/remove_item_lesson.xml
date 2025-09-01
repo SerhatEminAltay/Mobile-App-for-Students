@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvLessonItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Lesson - Code"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/btnDeleteLesson"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="−"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:background="#FF4444"
+        android:layout_marginStart="12dp" />
+</LinearLayout>
